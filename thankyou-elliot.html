@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Elliot</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Special+Elite&family=Caveat:wght@500;700&family=Courier+Prime:wght@400;700&display=swap');
+
+  *{box-sizing:border-box; margin:0; padding:0;}
+
+  html,body{
+    background:#1c2620;
+    min-height:100vh;
+  }
+
+  body{
+    display:flex;
+    justify-content:center;
+    padding: 40px 14px 70px;
+  }
+
+  .desk{
+    width:100%;
+    max-width:600px;
+  }
+
+  .paper{
+    background:
+      radial-gradient(ellipse at top left, rgba(255,255,255,0.5), transparent 60%),
+      #e9e4d6;
+    color:#26291f;
+    position:relative;
+    padding: 54px 38px 46px;
+    font-family:'Courier Prime', monospace;
+    box-shadow: 0 30px 70px -25px rgba(0,0,0,0.7);
+
+    /* torn top edge */
+    clip-path: polygon(
+      0% 1.5%, 3% 0%, 7% 1.2%, 11% 0.2%, 15% 1.4%, 19% 0.3%, 23% 1.1%,
+      27% 0.1%, 31% 1.3%, 35% 0.2%, 39% 1.2%, 43% 0.1%, 47% 1.4%,
+      51% 0.2%, 55% 1.1%, 59% 0.1%, 63% 1.3%, 67% 0.2%, 71% 1.2%,
+      75% 0.1%, 79% 1.4%, 83% 0.2%, 87% 1.1%, 91% 0.1%, 95% 1.3%,
+      100% 0.3%,
+      100% 100%, 0% 100%
+    );
+  }
+
+  .paper::before{
+    content:"";
+    position:absolute; inset:0;
+    background-image: repeating-linear-gradient(rgba(38,41,31,0.035) 0px, rgba(38,41,31,0.035) 1px, transparent 1px, transparent 3px);
+    pointer-events:none;
+    mix-blend-mode:multiply;
+  }
+
+  .dateline{
+    font-size:12.5px;
+    letter-spacing:0.04em;
+    color:#5c5a44;
+    text-align:right;
+    margin-bottom:34px;
+  }
+
+  .greeting{
+    font-size:19px;
+    margin-bottom:22px;
+  }
+
+  p{
+    font-size:15px;
+    line-height:1.85;
+    margin-bottom:18px;
+    text-align:left;
+  }
+
+  .indent{
+    text-indent: 22px;
+  }
+
+  .closing{
+    margin-top:30px;
+  }
+
+  .closing p{
+    margin-bottom:4px;
+  }
+
+  .signature{
+    font-family:'Caveat', cursive;
+    font-size:40px;
+    color:#2a3d2f;
+    margin-top:6px;
+    transform: rotate(-1.5deg);
+    display:inline-block;
+  }
+
+  .role{
+    font-size:11px;
+    letter-spacing:0.12em;
+    text-transform:uppercase;
+    color:#5c5a44;
+    margin-top:6px;
+  }
+
+  .stamp{
+    position:absolute;
+    bottom:28px;
+    right:34px;
+    width:74px;
+    height:74px;
+    border:1.5px solid #5c5a44;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    font-size:8px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:#5c5a44;
+    line-height:1.4;
+    opacity:0.7;
+    transform: rotate(9deg);
+  }
+
+  .coffee-ring{
+    position:absolute;
+    width:90px;
+    height:90px;
+    border:6px solid rgba(120,80,40,0.08);
+    border-radius:50%;
+    top:36px;
+    left:-20px;
+    pointer-events:none;
+  }
+
+  @media (max-width:480px){
+    .paper{ padding:44px 22px 40px; }
+    .stamp{ width:60px; height:60px; font-size:7px; right:20px; bottom:20px;}
+  }
+</style>
+</head>
+<body>
+<div class="desk">
+  <div class="paper">
+    <div class="coffee-ring"></div>
+    <div class="dateline">XPNode &middot; written, not posted</div>
+
+    <div class="greeting">Elliot,</div>
+
+    <p>I've started this a few times and deleted it, because it kept coming out sounding like a thank-you note for a job. And it was never just that.</p>
+
+    <p class="indent">You mentored me when I didn't know which direction forward even was. Not the kind of mentorship that's just advice dropped from a distance &mdash; the kind where you actually stayed close enough to notice when I was stuck, and said something before I had to ask. You built XPNode from nothing, and still had room in your day for me.</p>
+
+    <p class="indent">You opened doors I didn't know existed, and didn't make me perform gratitude for it. You just did it, the way people do things when they actually mean them.</p>
+
+    <p class="indent">And underneath all of it &mdash; the opportunities, the guidance, the job &mdash; there was just you, showing up for me as a person. Checking in when there was nothing in it for you. That part is the part I think about most.</p>
+
+    <p class="indent">You're in New York. I'm in Nigeria. There's an ocean and a time difference between us, and somehow none of that ever showed up in how you treated me. Distance is usually an excuse people use to care less. You never once used it that way.</p>
+
+    <p class="indent">If I'm honest, you're the best thing that's happened to me in this entire web3 journey. Not the biggest opportunity, not the best connection &mdash; you. The person who believed there was something worth building in me, before I fully believed it myself.</p>
+
+    <p class="indent">I don't know how to repay that kind of thing. I'm not sure it's supposed to be repaid. So I'll just say it plainly, the way it deserves to be said: thank you. For all of it. For staying.</p>
+
+    <div class="closing">
+      <p>With everything,</p>
+      <div class="signature">Northhh</div>
+      <div class="role">XPNode Labs</div>
+    </div>
+
+    <div class="stamp">Sovereignty<br>Discipline<br>Freedom</div>
+  </div>
+</div>
+</body>
+</html>
